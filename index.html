@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Tic-Tac-Toe</h1>
+
+      <div class="intro-screen">
+
+        <div>
+          <label for="player-1">Player 1: </label>
+          <input type="text" name="player-1" id="player-1" />
+        </div>
+
+        <p>VS</p>
+
+        <div>
+          <label for="player-2">Player 2: </label>
+          <input type="text" name="player-2" id="player-2" />
+        </div>
+
+        <div>
+          <button class="start">Start Game</button>
+        </div>
+      </div>
+
+      <div class="board"></div>
+      <div class="winnerScreen hidden">
+        <div class="winner"></div>
+        <button class="play-again">Play Again</button>
+      </div>
+    </div>
+<script src="ticScript.js"></script>
+  </body>
+</html>
